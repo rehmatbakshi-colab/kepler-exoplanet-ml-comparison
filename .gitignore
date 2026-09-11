@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large generated datasets
+*.npy
+*.npz
+*.fits
+*.h5
+*.hdf5
+
+# Raw light curves
+raw_flux/
+
+# Trained models
+*.joblib
+*.pt
+*.pth
+
+# Google Colab / local files
+drive/
+.env
+
+# Operating system
+.DS_Store

@@ -1,0 +1,7 @@
+Model A,Model B,A correct / B wrong,B correct / A wrong,p-value,Significant (p<0.05)
+Random Forest,XGBoost,0,0,1.0,False
+Random Forest,SVM,18,66,1.3328736909323258e-07,True
+Random Forest,Transformer,65,78,0.3156248974433415,False
+XGBoost,SVM,18,66,1.3328736909323258e-07,True
+XGBoost,Transformer,65,78,0.3156248974433415,False
+SVM,Transformer,47,12,5.1256292496887346e-06,True
