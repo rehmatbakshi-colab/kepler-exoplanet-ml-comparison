@@ -212,7 +212,7 @@ REPOSITORY STRUCTURE
 
 kepler-exoplanet-ml-comparison/
 |
-|-- README.txt
+|-- README.md
 |-- LICENSE
 |-- requirements.txt
 |-- .gitignore
@@ -220,14 +220,7 @@ kepler-exoplanet-ml-comparison/
 |-- notebooks/
 |   |-- 1_data_pipeline.ipynb
 |   |-- 2_data_preperation.ipynb
-|   |-- 3_models_evaluation_figures
-|
-|-- src/
-|   |-- data_processing.py
-|   |-- feature_engineering.py
-|   |-- models.py
-|   |-- evaluation.py
-|   `-- visualization.py
+|   `-- 3_models_evaluations_figures.ipynb
 |
 |-- figures/
 |   |-- final_test_set_grouped_bar_chart.png
@@ -242,8 +235,7 @@ kepler-exoplanet-ml-comparison/
     |-- bootstrap_confidence_intervals.csv
     `-- mcnemar_pairwise_comparisons.csv
 
-The exact notebook and file names may change as the repository is
-finalized.
+All code is in the three notebooks. There is no separate src/ folder.
 
 
 REPRODUCING THE ANALYSIS
@@ -270,12 +262,30 @@ light-curve files.
 
 4. Run the notebooks in order
 
-    01_data_pipeline.ipynb
-    02_data_preperation.ipynb
-    03_models_evaluation_figures
+    notebooks/1_data_pipeline.ipynb
+    notebooks/2_data_preperation.ipynb
+    notebooks/3_models_evaluations_figures.ipynb
+
+Run the first cell of each notebook before any other cell. The notebooks
+were written for Google Colab and expect the project folder
+/content/drive/MyDrive/Exoplanet_Project in Google Drive.
 The notebooks document the data preparation, feature engineering, model
 training, Transformer training, final evaluation, statistical analysis, and
 figure generation.
+
+Common errors
+
+- "ValueError: Mountpoint must not already contain files" when mounting
+  Google Drive: a previous mount attempt left files in /content/drive. Use
+  Runtime > Disconnect and delete runtime, reconnect, and run the mount
+  cell first.
+- "FileNotFoundError: Project folder not found": create the folder
+  My Drive/Exoplanet_Project in Google Drive and keep the outputs of
+  notebooks 1 and 2 (graph/, models/) inside it.
+- "NameError: name 'light_curves' is not defined": the runtime was
+  restarted and earlier cells were not rerun. Run the notebook from the top.
+- "TimeDeltaMissingUnitWarning" printed many times while processing light
+  curves: this is a harmless lightkurve warning, not an error.
 
 
 LIMITATIONS AND FUTURE WORK
