@@ -4,6 +4,7 @@ scikit-learn
 xgboost
 matplotlib
 scipy
-joblib
 torch
+astropy
+lightkurve
 jupyter

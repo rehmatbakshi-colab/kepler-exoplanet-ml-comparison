@@ -1,0 +1,4 @@
+split,koi_period,koi_duration,koi_depth,koi_prad,koi_model_snr,odd_even_ratio,secondary_depth,snr_computed
+train,0,0,16,16,16,15,118,0
+val,0,0,7,7,7,2,28,0
+test,0,0,6,6,6,2,44,0
