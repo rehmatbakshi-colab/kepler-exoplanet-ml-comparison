@@ -1,0 +1,10 @@
+,TN,FP,FN,TP
+Random Forest (tabular),69,7,5,128
+XGBoost (tabular),64,12,10,123
+SVM (tabular),60,16,11,122
+Random Forest (flux),54,22,17,116
+XGBoost (flux),53,23,17,116
+SVM (flux),57,19,18,115
+Transformer (flux),64,12,29,104
+CNN (flux),61,15,19,114
+MLP (tabular),66,10,13,120
